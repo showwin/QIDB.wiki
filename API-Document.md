@@ -26,6 +26,6 @@
 |review_span|定義見直しのタイミング||
 |indicator|指標タイプ|[割合, リスク調整, 平均値, 中央値]のいずれか|
 |created_at|作成日||
-|change_logs|変更履歴|[editor, message]を複数子に持つ|
+|change_logs|変更履歴|{editor, message}を複数子に持つ|
 |editor|変更者||
 |message|変更時のメッセージ||
