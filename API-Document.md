@@ -17,13 +17,13 @@ URL: `/api/v1/definition_api?project=xxx&id=yyy`
 * 1234: 指標番号が1234の定義書
 
 #### 例
-**/api/v1/definition_api?project=qip&id=1234**  
+* **/api/v1/definition_api?project=qip&id=1234**  
 QIPの指標番号1234の定義書
 
-**/api/v1/definition_api?id=all**  
+* **/api/v1/definition_api?id=all**  
 全ての機関のすべての定義書
 
-**/api/v1/definition_api?project=qip&id=all**  
+* **/api/v1/definition_api?project=qip&id=all**  
 QIPのすべての定義書
 
 #### 各データの説明
