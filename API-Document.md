@@ -1,3 +1,32 @@
+URL: `/api/v1/definition_api?project=xxx&id=yyy`
+
+**xxxの選択肢**
+* qip: QIP
+* jha: 日病
+* jmha: 全自病協
+* sai: 済生会
+* min: 全日本民医連
+* jma: 日本医師会
+* ajha: 全日病
+* nho: 国病
+* rofuku: 労災
+* jamcf: 慢医協
+
+**yyyの選択肢**
+* all: 全ての定義書
+* 1234: 指標番号が1234の定義書
+
+#### 例
+**/api/v1/definition_api?project=qip&id=1234**
+QIPの指標番号1234の定義書
+
+**/api/v1/definition_api?id=all**
+全ての機関のすべての定義書
+
+**/api/v1/definition_api?project=qip&id=all**
+QIPのすべての定義書
+
+#### 各データの説明
 |変数名|意味|型|詳細|
 |:--|:--|:--|:--|
 |project|プロジェクト名|文字列|[QIP,済生会,日本医師会,全国自治体病院] のいずれか|
