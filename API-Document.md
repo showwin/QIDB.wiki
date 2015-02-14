@@ -16,7 +16,7 @@ URL: `/api/v1/definition_api?project=xxx&id=yyy`
 * all: 全ての定義書
 * 1234: 指標番号が1234の定義書
 
-#### 例
+#### 使用例
 * **/api/v1/definition_api?project=qip&id=1234**  
 QIPの指標番号1234の定義書
 
